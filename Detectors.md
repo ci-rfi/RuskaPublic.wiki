@@ -1,3 +1,3 @@
 Detectors
 
-[Gatan](wiki/Gatan)
+[Gatan](wiki/Home)
