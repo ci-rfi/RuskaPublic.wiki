@@ -15,7 +15,7 @@
 ## Warming-up procedure
 
 1. Go to “Power User” mode
-2. Check the camera status from the “gear” icon. (If anything is wrong, email @Natalie ( [natalie.hackett@ametek.com](mailto:Natalie%20Hackett%20%3CNatalie.Hackett%40ametek.com%3E) )
+2. Check the camera status from the “gear” icon. (If anything is wrong, email @Natalie 
 3. Go to “Camera” tab, then “Temperature”
 4. Click “Yes” for the pop-up windows
 5. Set “target temperature”, and start
